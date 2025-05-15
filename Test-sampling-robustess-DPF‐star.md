@@ -46,8 +46,6 @@ This script automates the **batch computation of DPF-star descriptors** for a se
   <img src="https://raw.githubusercontent.com/maximedieudonne/DPF-star/refs/heads/master/research/test_sampling_robustess/data_test_sampling_robustess/sampled_meshes/sub-CC00063AN06_ses-15102_hemi-L_space-T2w_wm.surf/snapshot/sub-CC00063AN06_ses-15102_hemi-L_space-T2w_wm.surf_res75_dpfstar.png" width="30%" />
 </p>
 
-
-
 #### Workflow Description:
 
 1. **Initialize Environment**  
@@ -72,6 +70,14 @@ This script ensures that the **DPF-star signature** is computed for each mesh at
 ### Script Overview: `02_loop_histogram.py`
 
 This script performs **density visualization and statistical comparison** of DPF-star descriptors across different mesh resolutions. It is the third step in the `test_sampling_robustess` pipeline and is used to assess how mesh simplification affects the distribution of the computed descriptors.
+
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/maximedieudonne/DPF-star/refs/heads/master/research/test_sampling_robustess/data_test_sampling_robustess/stats/density_vs_sampling/sub-CC00621XX11_ses-177900_hemi-L_space-T2w_wm.surf_density_plot.png" width="30%" />
+<img src="https://raw.githubusercontent.com/maximedieudonne/DPF-star/refs/heads/master/research/test_sampling_robustess/data_test_sampling_robustess/stats/density_vs_sampling/sub-CC00063AN06_ses-15102_hemi-L_space-T2w_wm.surf_density_plot.png" width="30%" />
+<img src="https://raw.githubusercontent.com/maximedieudonne/DPF-star/refs/heads/master/research/test_sampling_robustess/data_test_sampling_robustess/stats/density_vs_sampling/sub-KKI2009_505_ses-MR1_hemi-L_space-T2w_wm.surf_density_plot.png" width="30%" />
+</p>
+
 
 #### Workflow Description:
 
