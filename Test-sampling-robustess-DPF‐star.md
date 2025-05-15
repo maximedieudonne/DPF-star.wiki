@@ -27,7 +27,7 @@ This script automates the **conversion, decimation, and visualization** of 3D me
 This process ensures that meshes at various levels of detail are consistently processed and visualized, enabling robust evaluation of sampling and decimation strategies.
 
 
-### 🚀 Script Overview: `01_loop_dpfstar.py`
+### Script Overview: `01_loop_dpfstar.py`
 
 This script automates the **batch computation of DPF-star descriptors** for a set of decimated 3D brain meshes across multiple resolutions. It is part of the `test_sampling_robustess` pipeline and works as a continuation of the decimation process handled by `00_loop_decimation.py`.
 
