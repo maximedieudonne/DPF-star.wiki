@@ -3,11 +3,10 @@
 This script automates the **conversion, decimation, and visualization** of 3D mesh files (in GIFTI format) for robustness testing in mesh sampling. It is part of the `test_sampling_robustess` pipeline and performs the following steps for each mesh in a dataset:
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/maximedieudonne/DPF-star/refs/heads/master/research/test_sampling_robustess/data_test_sampling_robustess/sampled_meshes/sub-CC00063AN06_ses-15102_hemi-L_space-T2w_wm.surf/snapshot/sub-CC00063AN06_ses-15102_hemi-L_space-T2w_wm.surf_res25.png" width="23%" />
-<img src="https://raw.githubusercontent.com/maximedieudonne/DPF-star/refs/heads/master/research/test_sampling_robustess/data_test_sampling_robustess/sampled_meshes/sub-CC00063AN06_ses-15102_hemi-L_space-T2w_wm.surf/snapshot/sub-CC00063AN06_ses-15102_hemi-L_space-T2w_wm.surf_res50.png" width="23%" />
-<img src="https://raw.githubusercontent.com/maximedieudonne/DPF-star/refs/heads/master/research/test_sampling_robustess/data_test_sampling_robustess/sampled_meshes/sub-CC00063AN06_ses-15102_hemi-L_space-T2w_wm.surf/snapshot/sub-CC00063AN06_ses-15102_hemi-L_space-T2w_wm.surf_res75.png" width="23%" />
+  <img src="https://raw.githubusercontent.com/maximedieudonne/DPF-star/refs/heads/master/research/test_sampling_robustess/data_test_sampling_robustess/sampled_meshes/sub-CC00063AN06_ses-15102_hemi-L_space-T2w_wm.surf/snapshot/sub-CC00063AN06_ses-15102_hemi-L_space-T2w_wm.surf_res25.png" width="30%" />
+<img src="https://raw.githubusercontent.com/maximedieudonne/DPF-star/refs/heads/master/research/test_sampling_robustess/data_test_sampling_robustess/sampled_meshes/sub-CC00063AN06_ses-15102_hemi-L_space-T2w_wm.surf/snapshot/sub-CC00063AN06_ses-15102_hemi-L_space-T2w_wm.surf_res50.png" width="30%" />
+<img src="https://raw.githubusercontent.com/maximedieudonne/DPF-star/refs/heads/master/research/test_sampling_robustess/data_test_sampling_robustess/sampled_meshes/sub-CC00063AN06_ses-15102_hemi-L_space-T2w_wm.surf/snapshot/sub-CC00063AN06_ses-15102_hemi-L_space-T2w_wm.surf_res75.png" width="30%" />
 </p>
-
 
 
 #### Workflow Description:
@@ -40,6 +39,14 @@ This process ensures that meshes at various levels of detail are consistently pr
 ### Script Overview: `01_loop_dpfstar.py`
 
 This script automates the **batch computation of DPF-star descriptors** for a set of decimated 3D brain meshes across multiple resolutions. It is part of the `test_sampling_robustess` pipeline and works as a continuation of the decimation process handled by `00_loop_decimation.py`.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/maximedieudonne/DPF-star/refs/heads/master/research/test_sampling_robustess/data_test_sampling_robustess/sampled_meshes/sub-CC00063AN06_ses-15102_hemi-L_space-T2w_wm.surf/snapshot/sub-CC00063AN06_ses-15102_hemi-L_space-T2w_wm.surf_res25_dpfstar.png" width="30%" />
+  <img src="https://raw.githubusercontent.com/maximedieudonne/DPF-star/refs/heads/master/research/test_sampling_robustess/data_test_sampling_robustess/sampled_meshes/sub-CC00063AN06_ses-15102_hemi-L_space-T2w_wm.surf/snapshot/sub-CC00063AN06_ses-15102_hemi-L_space-T2w_wm.surf_res50_dpfstar.png" width="30%" />
+  <img src="https://raw.githubusercontent.com/maximedieudonne/DPF-star/refs/heads/master/research/test_sampling_robustess/data_test_sampling_robustess/sampled_meshes/sub-CC00063AN06_ses-15102_hemi-L_space-T2w_wm.surf/snapshot/sub-CC00063AN06_ses-15102_hemi-L_space-T2w_wm.surf_res75_dpfstar.png" width="30%" />
+</p>
+
+
 
 #### Workflow Description:
 
