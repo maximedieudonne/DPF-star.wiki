@@ -3,11 +3,12 @@
 This script automates the **conversion, decimation, and visualization** of 3D mesh files (in GIFTI format) for robustness testing in mesh sampling. It is part of the `test_sampling_robustess` pipeline and performs the following steps for each mesh in a dataset:
 
 <p align="center">
-  <img src="research\test_sampling_robustess\data_test_sampling_robustess\sampled_meshes\sub-CC00063AN06_ses-15102_hemi-L_space-T2w_wm.surf\snapshot\sub-CC00063AN06_ses-15102_hemi-L_space-T2w_wm.surf_res10.png" width="23%" />
-    <img src="research\test_sampling_robustess\data_test_sampling_robustess\sampled_meshes\sub-CC00063AN06_ses-15102_hemi-L_space-T2w_wm.surf\snapshot\sub-CC00063AN06_ses-15102_hemi-L_space-T2w_wm.surf_res10.png" width="23%" />
-    <img src="research\test_sampling_robustess\data_test_sampling_robustess\sampled_meshes\sub-CC00063AN06_ses-15102_hemi-L_space-T2w_wm.surf\snapshot\sub-CC00063AN06_ses-15102_hemi-L_space-T2w_wm.surf_res10.png" width="23%" />
-    <img src="research\test_sampling_robustess\data_test_sampling_robustess\sampled_meshes\sub-CC00063AN06_ses-15102_hemi-L_space-T2w_wm.surf\snapshot\sub-CC00063AN06_ses-15102_hemi-L_space-T2w_wm.surf_res10.png" width="23%" />
+  <img src="/research/test_sampling_robustess/data_test_sampling_robustess/sampled_meshes/sub-CC00063AN06_ses-15102_hemi-L_space-T2w_wm.surf/snapshot/sub-CC00063AN06_ses-15102_hemi-L_space-T2w_wm.surf_res10.png" width="23%" />
+  <img src="/research/test_sampling_robustess/data_test_sampling_robustess/sampled_meshes/sub-CC00063AN06_ses-15102_hemi-L_space-T2w_wm.surf/snapshot/sub-CC00063AN06_ses-15102_hemi-L_space-T2w_wm.surf_res25.png" width="23%" />
+  <img src="/research/test_sampling_robustess/data_test_sampling_robustess/sampled_meshes/sub-CC00063AN06_ses-15102_hemi-L_space-T2w_wm.surf/snapshot/sub-CC00063AN06_ses-15102_hemi-L_space-T2w_wm.surf_res50.png" width="23%" />
+  <img src="/research/test_sampling_robustess/data_test_sampling_robustess/sampled_meshes/sub-CC00063AN06_ses-15102_hemi-L_space-T2w_wm.surf/snapshot/sub-CC00063AN06_ses-15102_hemi-L_space-T2w_wm.surf_res100.png" width="23%" />
 </p>
+
 
 
 #### Workflow Description:
