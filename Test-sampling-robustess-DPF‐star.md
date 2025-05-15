@@ -144,6 +144,12 @@ The goal of this script is to **map high-resolution descriptors onto lower-resol
 
 This script evaluates the **accuracy of DPF-star interpolation** by computing error metrics between the original low-resolution DPF-star textures and their interpolated versions (projected from high-resolution). It is the fifth and final step of the `test_sampling_robustess` pipeline.
 
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/maximedieudonne/DPF-star/refs/heads/master/research/test_sampling_robustess/data_test_sampling_robustess/stats/MSE_across_subjects/boxplot_NRMSE.png" width="50%" />
+</p>
+
+
 #### Workflow Description:
 
 1. **Environment Setup**  
